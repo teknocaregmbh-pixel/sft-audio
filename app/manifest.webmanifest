@@ -1,0 +1,24 @@
+{
+  "name": "Swiss Financial Time",
+  "short_name": "SFT News",
+  "description": "Swiss and global business news, markets and briefings.",
+  "id": "https://www.swissfinancialtime.ch/",
+  "start_url": "https://www.swissfinancialtime.ch/?utm_source=app",
+  "scope": "https://www.swissfinancialtime.ch/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff1e5",
+  "theme_color": "#08262b",
+  "lang": "en",
+  "categories": ["news", "business", "finance"],
+  "icons": [
+    {"src": "https://teknocaregmbh-pixel.github.io/sft-audio/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "https://teknocaregmbh-pixel.github.io/sft-audio/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "https://teknocaregmbh-pixel.github.io/sft-audio/app/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "https://teknocaregmbh-pixel.github.io/sft-audio/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Markets", "url": "https://www.swissfinancialtime.ch/p/markets.html", "icons": [{"src": "https://teknocaregmbh-pixel.github.io/sft-audio/app/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Business", "url": "https://www.swissfinancialtime.ch/search/label/business", "icons": [{"src": "https://teknocaregmbh-pixel.github.io/sft-audio/app/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

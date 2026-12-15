@@ -51,8 +51,14 @@ jobs:
         id: make
         run: python generate.py
 
+      - name: App files (icons + manifest for "install the app")
+        id: app
+        run: |
+          mkdir -p site/app
+          if ! diff -rq app site/app >/dev/null 2>&1; then cp -r app/. site/app/; echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+
       - name: Publish (branch "audio" = GitHub Pages)
-        if: steps.make.outputs.changed == 'true'
+        if: steps.make.outputs.changed == 'true' || steps.app.outputs.changed == 'true'
         run: |
           cd site
           git init -q -b audio
