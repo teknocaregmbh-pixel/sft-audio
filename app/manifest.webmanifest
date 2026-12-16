@@ -7,7 +7,7 @@
   "scope": "https://www.swissfinancialtime.ch/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#fff1e5",
+  "background_color": "#08262b",
   "theme_color": "#08262b",
   "lang": "en",
   "categories": ["news", "business", "finance"],
